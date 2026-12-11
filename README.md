@@ -4,18 +4,18 @@
 
 <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=700&size=22&duration=2800&pause=900&color=00FF9C&center=true&vCenter=true&width=760&lines=Choose+the+right+stack;Plan+the+whole+SDLC;Build+production+software;Ship+only+what+passes+the+gate" />
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) [![Skills: 30](https://img.shields.io/badge/Skills-30-blue.svg)](#skills) [![Version: 1.3.1](https://img.shields.io/badge/Version-1.3.1-green.svg)](#skills)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) [![Skills: 46](https://img.shields.io/badge/Skills-46-blue.svg)](#skills) [![Version: 1.4.0](https://img.shields.io/badge/Version-1.4.0-green.svg)](#skills)
 [![Claude Code](https://img.shields.io/badge/Claude%20Code-Compatible-purple.svg)](#install) [![Codex](https://img.shields.io/badge/Codex-Compatible-green.svg)](#install) [![Cursor](https://img.shields.io/badge/Cursor-Compatible-blue.svg)](#install)
 
 </div>
 
-| **30** | **7** | **7** | **3** | **6** | **MIT** |
+| **46** | **7** | **7** | **3** | **6** | **MIT** |
 |:---:|:---:|:---:|:---:|:---:|:---:|
 | SKILLS | STACK SKILLS | SDLC PHASES | HELPER SCRIPTS | EXAMPLE SESSIONS | LICENSE |
 
 # ai-agent-skills
 
-A self-contained bundle of 30 production-ready skills for your AI coding agent — stack and architecture choice, a full 7-phase SDLC, production builds with MERN, PERN, FastAPI, Go, Flutter, Electron.js and NestJS, and a strict quality gate of code review plus testing before anything ships — alongside bug hunting, security audits, agent memory, anti-slop UI design, MCP servers, Bangla LLM training, IPTV stream checks, video downloading, and free deployment. Each skill is a complete, runnable playbook with a workflow, a checklist, real examples, and explicit safety limits, so the agent follows a proven process instead of guessing.
+A self-contained bundle of 46 production-ready skills for your AI coding agent — stack and architecture choice, a full 7-phase SDLC, production builds with MERN, PERN, FastAPI, Go, Flutter, Electron.js and NestJS, and a strict quality gate of code review plus testing before anything ships — alongside bug hunting, security audits, agent memory, anti-slop UI design, MCP servers, Bangla LLM training, IPTV stream checks, video downloading, and free deployment. Each skill is a complete, runnable playbook with a workflow, a checklist, real examples, and explicit safety limits, so the agent follows a proven process instead of guessing.
 
 Built by [tunnabri-ops](https://github.com/tunnabri-ops) — software built to production standard, not as demos.
 
@@ -69,6 +69,27 @@ Every skill in this repo is:
 | 28 | `ui-design` | Your interface looks AI-generated and needs real typography, spacing, color, content, and accessibility. |
 | 29 | `video-downloader` | You want to download videos correctly — yt-dlp, HLS/m3u8 + ffmpeg, resume, quality picker. |
 | 30 | `web-research` | You want deep web research with verification — primary sources, cross-checks, real citations. |
+
+| 31 | `architecture-selector` | Choose the right system architecture for a project. |
+| 32 | `code-review-security` | Review code with a security focus. |
+| 33 | `database-engineering` | Design and engineer production databases. |
+| 34 | `dotnet-development` | Build production .NET applications. |
+| 35 | `electron-development` | Build Electron desktop applications. |
+| 36 | `flutter-development` | Build Flutter mobile applications. |
+| 37 | `go-backend-development` | Build Go backend services. |
+| 38 | `laravel-development` | Build Laravel web applications. |
+| 39 | `mern-pern-development` | Build MERN/PERN full-stack applications. |
+| 40 | `nextjs-development` | Build Next.js web applications. |
+| 41 | `project-discovery-research` | Research and discover project requirements. |
+| 42 | `python-backend-development` | Build Python backend services. |
+| 43 | `software-engineering-orchestrator` | Orchestrate a full software engineering workflow. |
+| 44 | `technical-documentation` | Write clear technical documentation. |
+| 45 | `technology-stack-selector` | Select the right technology stack. |
+| 46 | `testing-quality-assurance` | Test software and assure quality. |
+
+## What's new in v1.4.0
+
+- **46 skills total** — the 30 newer skills joined the original 16 in one bundle; nothing removed.
 
 ## What's new in v1.3.1
 
